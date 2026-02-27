@@ -1,0 +1,27 @@
+body{
+    background-color: rgb(57, 109, 109);
+ 
+    
+
+}
+.quadrado{
+    background-color: aliceblue;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+}
+
+.oi{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+}
+
+
+
+img{
+    width: 500px;
+    height: 700px;
+
+}
